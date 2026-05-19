@@ -1,0 +1,481 @@
+html{
+    scroll-behavior:smooth;
+}
+*{
+    margin: 0%;
+}
+.home,.about,.menu,.gallary,.review-section{
+    padding-top:90px;
+}
+nav{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    box-shadow: 5px 5px 0.5px rgb(243, 239, 239) ;
+    position: fixed;
+}
+.logo,.nav-bar,.icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo img{
+    width: 70px;
+    height: 70px;
+    border-radius: 50px;
+    margin-top: 5px;
+}
+.nav-bar a{
+  padding-right: 25px;
+}
+.icons a{
+    padding-right: 40px;
+}
+.nav-bar a,.icons a{
+    text-decoration:none;
+    font-size: 1.4rem;
+    color:rgba(0, 0, 0, 0.723)
+}
+.nav-bar a:hover,.icons a:hover{
+    background-color: goldenrod;
+    color:white;
+    border-radius: 20px;
+    padding:10px;
+
+}
+.home{
+    height:80vh;
+    width: 100%;
+    /* background-color: rgb(70, 148, 122); */
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+}
+.homematter{
+    width:100%;
+    height: 100vh;
+    border-radius: 2px solid black;
+    /* background-color: bisque; */
+}
+.homematter p,.homematter h1,.homematter button{
+    font-size: 1.5rem;
+    justify-content: left;
+    text-align: left;
+   margin-left: 130px;
+   padding-bottom: 50px;
+}
+.homematter button a,.about button a{
+    color:rgb(249, 244, 244);
+    text-decoration: none;
+    font-size: 1.3rem;
+}
+.homematter button,.about button{
+       background-color: goldenrod;
+       border:2px solid black;
+       border-radius: 10px;
+       padding: 10px
+}
+.homematter h1{
+    font-size: 2.5rem;
+    margin-top: 80px;
+}
+.homematter button:hover,.about button:hover{
+    background-color: black;
+    color:white
+}
+.about{
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+     height:80vh;
+    width: 100%;
+}
+.about p,.about h1,.about h2,.menuheading{
+    font-size: 1.3rem;
+    justify-content: left;
+    text-align: left;
+   padding-bottom: 50px;
+}
+.about h1,.gal h1,.review-section h1{
+    font-size: 2.5rem;}
+.about h2{
+    font-size: 2rem;}
+.menuheading h1,.gal h1,.review-section h1,.order h1{
+    text-align: center;
+}
+.menucard{
+    /* background-color: black; */
+    height:250vh;
+    width:100%;
+     display: grid;
+    grid-template-rows: 1fr 1fr;
+    border-radius: 50px;
+}
+.cardrow1,.cardrow2{
+    width:90%;
+    height:55vh;
+    /* background-color: aquamarine; */
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    /* background-color: beige; */
+    /* margin-left: 5%; */
+    margin: 10px 25px 10px 3%;
+}
+.cardrow1 .card,.cardrow2 .card{
+    border-radius: 10px;
+    border:2px solid black;
+     transition: 0.3ms;
+     margin:0px 20px 10px 0px;
+}
+.card img{
+    width:300px;
+    height: 250px;
+    background-color: cadetblue;
+    margin: 10px 20px 0px 20px;
+}
+.fa-solid.fa-star,.fa-solid.fa-star-half-stroke{
+    color:gold;
+
+}
+.card h2,.card p{
+    text-align: center;
+}
+
+.card button a{
+   text-decoration: none;
+    color:white;
+    padding:10px;
+    font-size: 1.2rem;
+}
+.card button{
+    background-color: rgba(0, 0, 0, 0.952);
+    margin: 10px 0px 1px 110px;
+    border-radius: 10px;
+}
+.card button:hover{
+    background-color: gold;
+    color:white;
+}
+.card:hover{
+     transform: scale(1.03);
+}
+.gallery{
+    height:110vh;
+    width: 90%;
+    margin: 5% 10% 6% 10%;
+    /* background-color: bisque; */
+}
+.gallery .gallone,.gallery .galltwo{
+    width:90%;
+height:50vh;
+/* background-color: black; */
+display: grid;
+grid-template-columns: 1fr 1fr 1fr;
+border: 2px solid white;
+}
+.gallimg img{
+ width: 90%;
+    height: 90%;
+    object-fit: cover; 
+    display: block;
+border: 2px solid black;}
+.review-container{
+    width:90%;
+    height: 55vh;
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin:0px 70px 0px 70px;
+}
+.customer{
+    border: 2px solid black;
+   margin-left: 18px;
+    border-radius: 20px;
+   
+}
+.customer a img{
+    width:200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: aquamarine;
+  /* margin: 10px 70px 10px 70px; */
+  margin-left: 60px;
+  margin-top: 20px;
+  transition: 1ms;
+}
+.customer h3,.customer p{
+    text-align: center;
+    justify-content: center;
+}
+.customer a img:hover,.customer h3:hover,.customer-details p:hover{
+    transform: scale(1.15);
+}
+.order{
+    height: 90vh;
+    width: 90%;
+   /* background-image: url('https://c8.alamy.com/comp/K09M31/classic-cheeseburger-isolated-on-white-background-front-view-K09M31.jpg'); */
+    margin-top: 70px;
+    margin-left: 70px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+ /* filter: blur(8px); */
+}
+.orderimg img{
+    /* background-color: rgb(100, 109, 109); */
+    background-size: cover;   
+    height: 90vh;
+}
+
+.order {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 90%;
+  margin: 70px auto;
+  align-items: center;
+  gap: 20px;
+}
+
+.orderimg img {
+  width: 100%;
+  height: auto;
+}
+
+.form1 {
+  padding: 20px;
+}
+
+.form1 h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.form1 form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.row {
+  display: flex;
+  gap: 20px;
+}
+
+.col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.form1 label {
+  font-size: 1rem;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form1 input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.orderbtn {
+  margin-top: 20px;
+  padding: 12px;
+  font-size: 1.2rem;
+  background: goldenrod;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 150px;
+}
+
+.orderbtn:hover {
+  background: black;
+  color: white;
+}
+.team{
+    width: 90%;
+    height: 45vh;
+    /* background-color: aqua; */
+     margin-top: 70px;
+    margin-left: 70px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+.class
+{
+    border: 1px solid rgb(233, 227, 227);
+    margin-left: 20px;
+    border-radius: 50%;
+    border:2px solid black;}
+.class .img{
+    width:240px;
+    height: 240px;
+     border: 1px solid black;
+    border-radius: 50%;
+    margin-left: 40px;
+    margin-top: 43px;
+
+}
+.img img{
+    width:100%;
+    height: 100%;
+    background-size: cover;
+    border-radius: 50%;
+}
+#footer{
+    margin-top: 60px;
+    width:100%;
+    height:40vh;
+    /* border: 2px solid black; */
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr  1fr 1fr;
+    background-color: rgb(239, 235, 235);
+    line-height:1.2;
+}
+.foot{
+    /* border:2px solid black; */
+    /* background-color: aquamarine; */
+    text-align: center;
+    padding-top: 70px;
+    font-size: 1.2rem;
+}
+.foot a{
+    text-decoration: none;
+    color:black;
+}
+p+h4{
+    line-height: 5;
+
+}
+h4 span{
+    color: rgb(240, 179, 24);
+    font-weight: 2rem;
+}
+/* ===== TABLET VIEW ===== */
+@media (max-width: 992px) {
+  nav {
+    grid-template-columns: 1fr 2fr 1fr;
+  }
+
+  .cardrow1, .cardrow2 {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .card img {
+    width: 200px;
+    height: 180px;
+  }
+
+  .gallery .gallone,
+  .gallery .galltwo {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+
+  .customer a img {
+    width: 150px;
+    height: 150px;
+  }
+
+  .order {
+    grid-template-columns: 1fr;
+  }
+
+  .team {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+/* ========== TABLET VIEW ========== */
+@media (max-width: 992px) {
+  .cardrow1, .cardrow2 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .card img {
+    width: 220px;
+    height: 180px;
+  }
+
+  .gallery .gallone, .gallery .galltwo {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .team {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .customer a img {
+    width: 160px;
+    height: 160px;
+  }
+}
+
+/* ========== MOBILE VIEW ========== */
+@media (max-width: 600px) {
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    position: fixed;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+    z-index: 999;
+  }
+
+  .nav-bar {
+    display: none;
+    flex-direction: column;
+    background: white;
+    position: absolute;
+    top: 70px;
+    right: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+  }
+
+  .nav-bar.active {
+    display: flex;
+  }
+
+  .nav-bar a {
+    padding: 12px 20px;
+    display: block;
+    text-align: left;
+  }
+
+  .menu-toggle {
+    display: block;
+    font-size: 1.8rem;
+    cursor: pointer;
+    color: black;
+  }
+
+  .cardrow1, .cardrow2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card img {
+    width: 150px;
+    height: 130px;
+  }
+
+  .gallery .gallone, .gallery .galltwo {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .team {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .customer a img {
+    width: 120px;
+    height: 120px;
+  }
+
+  #footer {
+    grid-template-columns: repeat(2, 1fr);
+    height: auto;
+    padding: 20px;
+  }
+}
